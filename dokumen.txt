@@ -1,2 +1,2 @@
 "Halo, ini baris pertama di proyek Git saya!" 
-Hola
+Hola"Tes push dari lokasi folder baru di Documents GitHub!" 
