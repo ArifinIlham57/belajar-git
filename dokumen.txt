@@ -1,2 +1,3 @@
 "Halo, ini baris pertama di proyek Git saya!" 
 Hola"Tes push dari lokasi folder baru di Documents GitHub!" 
+Belajar Git pakai VS Code ternyata lebih seru!
